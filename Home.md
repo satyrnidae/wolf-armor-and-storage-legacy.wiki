@@ -12,7 +12,7 @@ This wiki is recent as of Wolf Armor and Storage version 1.3.
 * [Mod Download](https://mods.curse.com/mc-mods/minecraft/253689-wolf-armor-and-storage) - Curse mods page
 
 ## Using the Mod
-* [Getting Started](https://github.com/CenturionFox/wolfarmor/wiki/getting_started) - Installing and using the mod
+* [Getting Started](https://github.com/CenturionFox/wolfarmor/wiki/Getting-Started) - Installing and using the mod
 
 
 ## Contributing
