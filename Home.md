@@ -13,6 +13,9 @@ This wiki is recent as of Wolf Armor and Storage version 1.3.
 
 ## Using the Mod
 * [Getting Started](https://github.com/CenturionFox/wolfarmor/wiki/Getting-Started) - Installing and using the mod
-
+* [Configuration](https://github.com/CenturionFox/wolfarmor/wiki/Configuration) - Configuring mod settings
+* [Items and Crafting](https://github.com/CenturionFox/wolfarmor/wiki/Items-and-Crafting) - Crafting recipes and item information
+* [Uninstallation](https://github.com/CenturionFox/wolfarmor/wiki/Uninstalling-the-Mod) - Uninstalling the mod
 
 ## Contributing
+* _todo_
