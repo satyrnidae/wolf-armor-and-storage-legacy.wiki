@@ -19,4 +19,5 @@ This wiki is recent as of Wolf Armor and Storage version 1.3.
 
 ## Contributing
 * [Translations](https://github.com/CenturionFox/wolfarmor/wiki/Translating-the-Mod) - Help translate the mod into new languages
-* [Workspace Setup](https://github.com/CenturionFox/wolfarmor/wiki/Workspace-Setup) - Workspace setup
+* [Workspace Setup](https://github.com/CenturionFox/wolfarmor/wiki/Workspace-Setup) - Setting up your workspace for development
+* [Versioning](https://github.com/CenturionFox/wolfarmor
