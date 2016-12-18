@@ -18,4 +18,5 @@ This wiki is recent as of Wolf Armor and Storage version 1.3.
 * [Uninstallation](https://github.com/CenturionFox/wolfarmor/wiki/Uninstalling-the-Mod) - Uninstalling the mod
 
 ## Contributing
-* _todo_
+* [Translations](https://github.com/CenturionFox/wolfarmor/wiki/Translating-the-Mod) - Help translate the mod into new languages
+* [Workspace Setup](https://github.com/CenturionFox/wolfarmor/wiki/Workspace-Setup) - Workspace setup
